@@ -1,0 +1,76 @@
+.ProductBasket {
+    width: 300px;
+    height: 480px;
+    padding: 30px;
+    box-shadow: 0px 0px 5px 5px #dfdddf;
+    margin: auto;
+}
+
+.ProductBasket img {
+    height: 250px;
+    width: auto;
+    margin-bottom: 10px;
+}
+
+.ProductBasket h1 {
+    font-size: 20pt;
+    margin-bottom: 10px;
+}
+
+.ProductBasket p {
+    font-size: 14pt;
+    margin-bottom: 10px;
+}
+
+.ProductBasket .del {
+  height: 40px;
+  padding: 0 16px;
+  background-color: #f44336; 
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(244, 67, 54, 0.25);
+  outline: none;
+}
+
+.ProductBasket .del:hover {
+  background-color: #e53935; 
+  box-shadow: 0 4px 10px rgba(244, 67, 54, 0.35);
+  transform: translateY(-1px);
+}
+
+.ProductBasket .basketQty {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.ProductBasket .basketQty button {
+  height: 40px;
+  padding: 0 16px;
+  background-color: #f44336; 
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(244, 67, 54, 0.25);
+  outline: none;
+}
+
+.ProductBasket .basketQty button:hover {
+  background-color: #e53935; 
+  box-shadow: 0 4px 10px rgba(244, 67, 54, 0.35);
+  transform: translateY(-1px);
+}

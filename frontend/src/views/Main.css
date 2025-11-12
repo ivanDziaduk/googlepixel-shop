@@ -1,0 +1,49 @@
+.Main img {
+    padding-bottom: 30px;
+}
+
+.Main .addProduct {
+  height: 40px;
+  padding: 0 16px;
+  background-color: #f44336; 
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(244, 67, 54, 0.25);
+  outline: none;
+}
+
+.Main .addProduct:hover {
+  background-color: #e53935; 
+  box-shadow: 0 4px 10px rgba(244, 67, 54, 0.35);
+  transform: translateY(-1px);
+}
+
+.Main .mainGrid {
+    width: 100%;
+    padding: 30px;
+    row-gap: 30px;
+    min-height: calc(100vh - 50px - 50px);
+    background-color: #ffffff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+    .Main .mainGrid {
+        min-height: calc(100vh - 160px - 50px);
+        padding: 10px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 426px) {
+    .Main .mainGrid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

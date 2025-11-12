@@ -1,0 +1,43 @@
+.Registration {
+    display: flex;
+    flex-direction: column;
+    margin: 5% 15%;
+}
+
+.Registration h1 {
+    margin-bottom: 20px;
+}
+
+.Registration input {
+    height: 30px;
+    width: auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.Registration button {
+  height: 40px;
+  padding: 0 16px;
+  background-color: #f44336; 
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(244, 67, 54, 0.25);
+  outline: none;
+}
+
+.Registration button:hover {
+  background-color: #e53935; 
+  box-shadow: 0 4px 10px rgba(244, 67, 54, 0.35);
+  transform: translateY(-1px);
+}
+
+.Registration #loginError {
+    color: red;
+    margin-top: 10px;
+}

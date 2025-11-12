@@ -1,0 +1,66 @@
+.UserBox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px; 
+}
+
+.UserBox p {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.UserBox button {
+  width: 150px;
+  height: 40px;
+  padding: 0 16px;
+  background-color: #f44336; 
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(244, 67, 54, 0.25);
+  outline: none;
+}
+
+.UserBox button:hover {
+  background-color: #e53935; 
+  box-shadow: 0 4px 10px rgba(244, 67, 54, 0.35);
+  transform: translateY(-1px);
+}
+
+.UserBox button:active {
+  background-color: #d32f2f;
+  box-shadow: 0 2px 4px rgba(244, 67, 54, 0.3);
+  transform: translateY(0);
+}
+
+.UserBox button:focus-visible {
+  box-shadow: 0 0 0 3px rgba(244, 67, 54, 0.3), 0 2px 6px rgba(244, 67, 54, 0.25);
+}
+
+
+@media (max-width: 426px) {
+  .UserBox {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .UserBox p {
+    text-align: center;
+    margin: 0;
+  }
+
+  .UserBox button {
+    width: 100%;
+    max-width: 200px;
+  }
+}
